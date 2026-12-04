@@ -1,0 +1,13 @@
+---
+- name: OS based Installation
+  hosts: dev
+  connection: ssh
+
+  tasks:
+    - name: Redhat based Installation
+      yum: name=tree state=present
+      when: ansible_os_family == "RedHat"
+
+    - name: Ubuntu based Installation
+      apt: name=tree state=present
+      when: ansible_os_family == "Debian"

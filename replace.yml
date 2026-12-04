@@ -1,0 +1,13 @@
+---
+- name: Replace
+  hosts: dev
+  connection: ssh
+
+  tasks:
+
+    - name: Replace file1 PORT
+      replace:
+        path: /root/ansible-practice/file1
+        regexp: 'PORT 2000'
+        replace: 'PORT 3000'
+

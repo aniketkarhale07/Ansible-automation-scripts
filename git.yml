@@ -1,0 +1,15 @@
+---
+- name: Git
+  hosts: dev
+  connection: ssh
+
+  tasks:
+
+    - name: Clone git repo
+      git:
+        repo: https://github.com/aarushtechnologies/java1.git
+        dest: /root/ansible-practice/git-prhut
+        version: main
+        force: yes
+
+

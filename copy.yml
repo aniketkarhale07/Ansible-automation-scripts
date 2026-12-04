@@ -1,0 +1,11 @@
+---
+- name: Copy
+  hosts: dev
+  connection: ssh
+
+  tasks:
+    - name: copying a file
+      copy:
+        src: resume3
+        dest: /root/demo1/ansible-notes
+

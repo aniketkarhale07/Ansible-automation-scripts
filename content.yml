@@ -1,0 +1,12 @@
+---
+- name: Copy
+  hosts: dev
+  connection: ssh
+
+  tasks:
+    - name: creating file & write into it.
+      copy:
+        dest: /root/ansible-practice/file1
+        content: |
+                  Hell Wolrd
+                  Vaijapur

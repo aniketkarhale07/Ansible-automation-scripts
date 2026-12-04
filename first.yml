@@ -1,0 +1,12 @@
+---
+- name: Installation
+  hosts: dev
+  connection: ssh
+
+  tasks:
+    - name: Installation & Uninstallation
+      action: yum name=tree state=present
+
+
+
+

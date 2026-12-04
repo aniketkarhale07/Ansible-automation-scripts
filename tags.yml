@@ -1,0 +1,19 @@
+---
+- name: copy
+  hosts: dev
+  connection: ssh
+
+  tasks:
+    - name: Create file1
+      file: path="/root/ansible-practice/file101" state=touch
+
+    - name: Create file2
+      file: path="/root/ansible-practice/file102" state=touch
+      tags: aarush
+
+    - name: Create file3
+      file: path="/root/ansible-practice/file103" state=touch
+
+    - name: Create file4
+      file: path="/root/ansible-practice/file104" state=touch
+      tags: aarush

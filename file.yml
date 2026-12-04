@@ -1,0 +1,11 @@
+---
+- name: Create  a file
+  hosts: dev
+  connection: ssh
+
+  tasks:
+    - name: File
+      file: 
+        path: "demo/Ansible-file-demo"
+        state: touch
+

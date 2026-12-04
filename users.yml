@@ -1,0 +1,17 @@
+---
+- name: Installation
+  hosts: dev
+  connection: ssh
+
+  tasks:
+    - name: Create single user
+      user:
+        name: kartikkumar
+        state: present
+
+
+
+
+
+
+

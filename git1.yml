@@ -1,0 +1,11 @@
+---
+- name: git clone
+  hosts: dev
+  connection: ssh
+
+  tasks:
+    - name: public repo cloning
+      git:
+        repo: "https://github.com/aniketkarhale07/html-project1.git"
+        dest: "/root/ansible-practice/ansa2"
+        version: "main"

@@ -1,0 +1,14 @@
+---
+- name: template
+  hosts: dev
+  connection: ssh
+
+  tasks:
+    - name: template
+      template:
+        src: myproject
+        dest: /root/demo1/ansible-notes
+        owner: baba1
+        group: baba1
+        mode: '0777'
+

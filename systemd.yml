@@ -1,0 +1,19 @@
+---
+- name: Copy
+  hosts: dev
+  connection: ssh
+
+  tasks:
+
+    - name: Start the service
+      systemd:
+        name: httpd
+        state: restarted
+        enabled: yes
+
+    - name: Launch Website - Write Content
+      copy:
+        dest: /var/www/html/balumama/index.html
+        content: |
+                  <h1> Hello Sukun chaha... </h1>
+

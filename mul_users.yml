@@ -1,0 +1,17 @@
+---
+- name: User creation
+  hosts: dev
+  connection: ssh
+
+  tasks:
+    - name: Create multiple users
+      user: name={{item}} state=present
+
+      with_items:
+        - baba1
+        - baba2
+        - baba3
+        - baba4
+        - baba5
+
+
